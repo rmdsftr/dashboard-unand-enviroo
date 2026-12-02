@@ -1,75 +1,40 @@
-# React + TypeScript + Vite
+# Dashboard Pengelolaan Sampah Anorganik Kampus
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend of the public waste-management dashboard for the Universitas Andalas campus.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-19.3-61DAFB?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8.4-646CFF?style=flat-square&logo=vite&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack%20Query-5-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+A read-only dashboard that reports how much inorganic waste the campus collects, what it is
+made of, and what it earns when sold on to collectors. It combines the two campus waste banks —
+**Bank Sampah SWCT** and **Bank Sampah Enviro Andalas** — into a single view, with figures
+sourced from the waste-bank records held in the **ENVIROO** main system.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This repository contains the frontend only: a single-page client that reads the dashboard data
+from a REST API. The interface is in Indonesian, since it is written for the campus community
+it reports on.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Period filter** — this month, the last three months, this year, or a custom date range.
+  One filter drives the whole page, and the selection is kept in the URL so a view can be
+  shared or bookmarked.
+- **Collection totals** — total waste collected per unit (kg, pcs, liter) and the number of
+  waste types recorded.
+- **Composition by category** — how the collected weight is split across waste categories.
+- **Volume per waste type** — a ranking of individual waste types, switchable by unit.
+- **Sales trend** — monthly sales to collectors, viewable in rupiah or in points.
+- **Waste type detail** — every waste type with its category, unit, volume and sales total,
+  with search, sorting and pagination.
+- **Waste banks and members** — registered and active member counts for each waste bank.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Tech stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+- **React 19** + **TypeScript 6**, built with **Vite 8**
+- **TanStack Query 5** for data fetching and caching
+- Plain CSS with shared design tokens — no UI or chart libraries
+- **ESLint 10** with the React Hooks and React Refresh plugins
