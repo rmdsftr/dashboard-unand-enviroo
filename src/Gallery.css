@@ -1,0 +1,45 @@
+.gal-kolom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--panel-gap);
+  align-items: flex-start;
+}
+
+.gal-baris {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--panel-gap);
+  align-items: flex-start;
+}
+
+.gal-baris--tengah {
+  align-items: center;
+}
+
+.gal-grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-4);
+}
+
+@media (max-width: 767.98px) {
+  .gal-kolom,
+  .gal-baris {
+    align-items: stretch;
+  }
+
+  .gal-baris {
+    flex-direction: column;
+    gap: var(--box-gap);
+  }
+
+  .gal-baris--tengah {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .gal-grid3 {
+    grid-template-columns: 1fr;
+    gap: var(--box-gap);
+  }
+}

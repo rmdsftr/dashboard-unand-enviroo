@@ -1,0 +1,51 @@
+.ds-seg {
+  display: flex;
+  gap: var(--sp-1);
+  padding: var(--sp-1);
+  border-radius: var(--r-pill);
+  min-width: 0;
+}
+
+.ds-seg--periode {
+  background: var(--white);
+  flex-wrap: wrap;
+}
+
+.ds-seg--kartu {
+  background: var(--bg);
+}
+
+.ds-seg__btn {
+  height: var(--pill-h);
+  padding: 0 var(--pill-pad-x);
+  border: 0;
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--fs-control);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ds-seg--periode .ds-seg__btn {
+  height: var(--filter-h);
+}
+
+.ds-seg__btn[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--white);
+}
+
+@media (max-width: 767.98px) {
+  .ds-seg {
+    display: grid;
+    grid-template-columns: repeat(var(--seg-kolom), minmax(0, 1fr));
+  }
+
+  .ds-seg__btn {
+    width: 100%;
+    padding: 0 var(--sp-1);
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

@@ -1,0 +1,33 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.page__body {
+  padding: var(--page-pad-top) var(--page-pad-x) var(--page-pad-bottom);
+}
+
+.page__inner {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--card-gap);
+}
+
+.page__duo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--card-gap);
+  align-items: stretch;
+}
+
+.page__duo > .ds-komposisi {
+  flex: 1 1 300px;
+}
+
+.page__duo > .ds-volume {
+  flex: 1.5 1 420px;
+}

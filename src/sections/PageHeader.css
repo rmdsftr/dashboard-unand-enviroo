@@ -1,0 +1,120 @@
+.ds-head[id] {
+  scroll-margin-top: var(--anchor-offset);
+}
+
+.ds-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--card-gap-in);
+}
+
+.ds-head__judul {
+  flex: 1 1 380px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.ds-head__eyebrow {
+  font-size: var(--fs-eyebrow);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ds-head__h1 {
+  font-size: var(--fs-h1);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.ds-head__sub {
+  font-size: var(--fs-sub);
+  color: var(--muted);
+}
+
+.ds-head__filter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--sp-2);
+}
+
+.ds-head__tanggal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  align-items: center;
+  font-size: var(--fs-caption);
+  font-weight: 600;
+}
+
+.ds-head__tgl {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.ds-head__input {
+  height: var(--input-h);
+  padding: 0 var(--sp-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  background: var(--white);
+  color: var(--ink);
+  font-size: var(--fs-control);
+  min-width: 0;
+}
+
+.ds-head__error {
+  font-size: var(--fs-caption);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+@media (max-width: 767.98px) {
+  .ds-head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--card-gap);
+  }
+
+  .ds-head__judul {
+    flex: 1 1 auto;
+    gap: var(--sp-1);
+  }
+
+  .ds-head__h1 {
+    text-wrap: balance;
+  }
+
+  .ds-head__sub {
+    white-space: nowrap;
+  }
+
+  .ds-head__filter {
+    align-items: stretch;
+  }
+
+  .ds-head__tanggal {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--sp-2);
+    font-size: var(--fs-caption);
+  }
+
+  .ds-head__tgl {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--sp-1);
+  }
+
+  .ds-head__input {
+    padding: 0 var(--sp-3);
+  }
+}

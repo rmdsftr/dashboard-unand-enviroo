@@ -1,0 +1,25 @@
+.lazy-section[id] {
+  scroll-margin-top: var(--anchor-offset);
+}
+
+.lazy-section {
+  transition:
+    opacity var(--reveal-dur) var(--reveal-ease),
+    transform var(--reveal-dur) var(--reveal-ease);
+}
+
+.lazy-section[data-reveal='out'] {
+  opacity: 0;
+  transform: translateY(var(--reveal-shift));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lazy-section {
+    transition: none;
+  }
+
+  .lazy-section[data-reveal='out'] {
+    opacity: 1;
+    transform: none;
+  }
+}

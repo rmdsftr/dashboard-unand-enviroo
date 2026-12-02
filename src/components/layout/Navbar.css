@@ -1,0 +1,139 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--nav-bg);
+  backdrop-filter: blur(var(--nav-blur));
+  -webkit-backdrop-filter: blur(var(--nav-blur));
+  padding: 0 var(--page-pad-x);
+}
+
+.navbar__inner {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  min-height: var(--nav-h);
+  padding: var(--nav-pad-y) 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-width: 0;
+  text-decoration: none;
+}
+
+.navbar__logo {
+  height: var(--logo);
+  width: auto;
+  flex: none;
+}
+
+.navbar__brand-name {
+  font-size: var(--fs-brand);
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.navbar__menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1);
+}
+
+.navbar__link {
+  display: inline-flex;
+  align-items: center;
+  height: var(--row-h);
+  padding: 0 var(--sp-4);
+  font-size: var(--fs-menu);
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.navbar__link--active {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+
+.navbar__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  height: var(--row-h);
+  color: var(--muted);
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.navbar__nav {
+  padding: var(--nav-pad-y) 0;
+}
+
+.navbar__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.navbar__burger {
+  width: var(--row-h);
+  height: var(--row-h);
+  flex: none;
+  margin-right: calc(-1 * var(--sp-2));
+  border: 0;
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar__drawer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  padding: var(--sp-2) 0 var(--sp-1);
+  margin: 0 calc(-1 * var(--sp-4));
+}
+
+.navbar__drawer .navbar__link {
+  display: flex;
+  height: var(--row-h);
+}
+
+.navbar__meta--drawer {
+  display: flex;
+  height: var(--filter-h);
+  padding: 0 var(--sp-4);
+}
+
+@media (max-width: 767.98px) {
+  .navbar__brand {
+    gap: var(--sp-2);
+  }
+
+  .navbar__link,
+  .navbar__burger {
+    height: 44px;
+  }
+
+  .navbar__drawer .navbar__link {
+    padding: 0 var(--sp-4);
+    font-size: var(--fs-menu);
+  }
+}

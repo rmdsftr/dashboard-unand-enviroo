@@ -1,0 +1,81 @@
+.ds-bars {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--row-gap);
+  min-width: 0;
+}
+
+.ds-bar {
+  position: relative;
+  height: var(--row-h);
+  border-radius: var(--r-pill);
+  background: var(--bg);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: 0 var(--pill-pad-x);
+  min-width: 0;
+}
+
+.ds-bar__isi {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: var(--bar-w);
+  border-radius: var(--r-pill);
+  background: var(--sage);
+  animation: ds-bar-tumbuh var(--draw-dur) var(--reveal-ease) backwards;
+  animation-delay: calc(var(--bar-i, 0) * var(--draw-stagger));
+  transition: width var(--draw-dur) var(--reveal-ease);
+}
+
+@keyframes ds-bar-tumbuh {
+  from {
+    width: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-bar__isi {
+    animation: none;
+    transition: none;
+  }
+}
+
+.ds-bar__nama,
+.ds-bar__nilai {
+  position: relative;
+  font-size: var(--fs-body);
+  white-space: nowrap;
+}
+
+.ds-bar__nama {
+  font-weight: 600;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ds-bar__nilai {
+  font-weight: 700;
+  flex: none;
+}
+
+.ds-bar:first-child .ds-bar__isi {
+  background: var(--green);
+}
+
+.ds-bar:first-child .ds-bar__nama,
+.ds-bar:first-child .ds-bar__nilai {
+  color: var(--white);
+}
+
+@media (max-width: 767.98px) {
+  .ds-bar {
+    gap: var(--sp-2);
+  }
+}

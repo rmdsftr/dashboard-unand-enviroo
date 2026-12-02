@@ -1,0 +1,14 @@
+.footer {
+  margin-top: auto;
+  padding: 0 var(--page-pad-x);
+}
+
+.footer__inner {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  border-top: 1px solid var(--line-soft);
+  padding: var(--footer-pad-top) 0 var(--footer-pad-bottom);
+  text-align: center;
+  font-size: var(--fs-footer);
+  color: var(--muted);
+}

@@ -1,0 +1,93 @@
+.ds-stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  padding: var(--hero-box-pad);
+  border-radius: var(--hero-box-r);
+  min-width: 0;
+}
+
+.ds-stat--ringkas {
+  justify-content: flex-start;
+  gap: var(--sp-1);
+  padding: var(--summary-pad);
+  border-radius: var(--summary-r);
+}
+
+.ds-stat--sage {
+  background: var(--sage);
+  color: var(--ink);
+}
+
+.ds-stat--green {
+  background: var(--green);
+  color: var(--white);
+}
+
+.ds-stat--putih {
+  background: var(--white);
+  color: var(--ink);
+}
+
+.ds-stat--ink {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.ds-stat--bg {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.ds-stat--ink .ds-stat__label {
+  color: var(--sage);
+}
+
+.ds-stat--bg .ds-stat__label {
+  color: var(--muted);
+}
+
+.ds-stat__label {
+  font-size: var(--fs-box-label);
+  font-weight: 600;
+}
+
+.ds-stat--ringkas .ds-stat__label {
+  font-size: var(--fs-trend-label);
+}
+
+.ds-stat__nilai {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--sp-1);
+  white-space: nowrap;
+}
+
+.ds-stat__angka {
+  font-size: var(--fs-box);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.ds-stat--ringkas .ds-stat__angka {
+  font-size: var(--fs-trend-num);
+}
+
+.ds-stat__satuan {
+  font-size: var(--fs-box-label);
+  font-weight: 600;
+}
+
+@media (max-width: 767.98px) {
+  .ds-stat {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--sp-3);
+  }
+
+  .ds-stat--ringkas {
+    justify-content: space-between;
+  }
+}

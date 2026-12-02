@@ -1,0 +1,250 @@
+:root {
+  --ink: #332C0F;
+  --muted: #6B6445;
+  --sage: #BCB893;
+  --green: #768064;
+  --white: #FFFFFF;
+  --bg: #F6F5EF;
+  --line: #DCD9C8;
+  --line-soft: #E4E1D4;
+  --row: #EFEDE4;
+  --grid: #E8E5DA;
+  --track-dark: #4A4327;
+
+  --nav-bg: rgba(246, 245, 239, 0.72);
+  --nav-blur: 12px;
+
+  --donut-1: #332C0F;
+  --donut-2: #768064;
+  --donut-3: #BCB893;
+  --donut-4: #D2D7CA;
+  --donut-5: #ECEBE2;
+
+  --trend-1: #332C0F;
+  --trend-2: #768064;
+  --trend-3: #BCB893;
+  --trend-4: #9C9573;
+  --trend-5: #C3CBB5;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-12: 48px;
+
+  --ff: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --fs-eyebrow: 11px;
+  --fs-h1: 22px;
+  --fs-sub: 13px;
+  --fs-h2: 15px;
+  --fs-h3: 14px;
+  --fs-caption: 12px;
+  --fs-body: 13px;
+  --fs-small: 12px;
+  --fs-brand: 14px;
+  --fs-menu: 13px;
+  --fs-meta: 12px;
+  --fs-control: 13px;
+
+  --fs-hero: 40px;
+  --fs-hero-unit: 16px;
+  --fs-hero-caption: 12px;
+  --fs-box: 20px;
+  --fs-box-label: 12px;
+
+  --fs-donut-num: 20px;
+  --fs-donut-label: 11px;
+
+  --fs-trend-num: 20px;
+  --fs-trend-label: 12px;
+  --fs-axis: 11px;
+
+  --fs-th: 11px;
+  --fs-td: 13px;
+  --fs-td-sub: 12px;
+  --fs-badge: 11px;
+  --fs-arrow: 11px;
+
+  --fs-nasabah: 36px;
+  --fs-nasabah-unit: 13px;
+  --fs-stat: 20px;
+  --fs-stat-label: 11px;
+  --fs-circle-num: 16px;
+
+  --page-max: 1200px;
+  --page-pad-x: 32px;
+  --page-pad-top: 24px;
+  --page-pad-bottom: 32px;
+  --nav-h: 56px;
+  --nav-pad-y: 8px;
+  --logo: 32px;
+  --anchor-offset: calc(var(--nav-h) + var(--sp-4));
+
+  --card-gap: 16px;
+  --card-pad: 20px;
+  --card-gap-in: 16px;
+  --card-r: 20px;
+
+  --panel-pad: 16px;
+  --panel-gap: 12px;
+  --panel-r: 16px;
+
+  --box-pad: 12px;
+  --box-r: 12px;
+  --hero-box-pad: 16px;
+  --hero-box-r: 16px;
+  --box-gap: 8px;
+  --summary-pad: 12px 16px;
+  --summary-r: 16px;
+
+  --r-pill: 999px;
+  --row-h: 34px;
+  --row-gap: 8px;
+  --pill-h: 34px;
+  --pill-pad-x: 12px;
+  --filter-h: 34px;
+  --input-h: 34px;
+  --page-btn: 34px;
+  --search-w: 260px;
+  --circle: 36px;
+  --bar-h: 8px;
+  --dot: 10px;
+  --swatch-w: 16px;
+  --swatch-h: 4px;
+  --legend-pct-w: 40px;
+
+  --donut-size: 150px;
+  --donut-hole: 92px;
+  --chart-h: 220px;
+  --chart-axis-w: 44px;
+  --chart-stroke: 2.5px;
+  --chart-dot: 9px;
+  --chart-dot-border: 2.5px;
+  --chart-bulan-h: 16px;
+
+  --table-min-w: 720px;
+  --table-row-h: 42px;
+  --table-gap: 12px;
+  --table-pad-x: 16px;
+  --th-h: 38px;
+  --th-gap: 4px;
+  --badge-h: 22px;
+
+  --reveal-dur: 620ms;
+  --reveal-ease: cubic-bezier(0.33, 1, 0.68, 1);
+  --reveal-shift: 20px;
+
+  --draw-dur: 900ms;
+  --draw-stagger: 45ms;
+
+  --sweep-dur: 1600ms;
+  --sweep-delay: 350ms;
+  --sweep-ease: linear;
+
+  --footer-pad-top: 16px;
+  --footer-pad-bottom: 24px;
+  --fs-footer: 12px;
+}
+
+@media (max-width: 767.98px) {
+  :root {
+    --fs-eyebrow: 11px;
+    --fs-h1: 22px;
+    --fs-sub: 12px;
+    --fs-h2: 17px;
+    --fs-h3: 15px;
+    --fs-caption: 13px;
+    --fs-body: 13px;
+    --fs-small: 13px;
+    --fs-brand: 15px;
+    --fs-menu: 15px;
+    --fs-control: 13px;
+
+    --fs-hero: 48px;
+    --fs-hero-unit: 20px;
+    --fs-hero-caption: 13px;
+    --fs-box: 18px;
+    --fs-box-label: 13px;
+
+    --fs-donut-num: 20px;
+    --fs-donut-label: 11px;
+
+    --fs-trend-num: 14px;
+    --fs-th: 12px;
+    --fs-td: 14px;
+    --fs-td-sub: 13px;
+    --fs-badge: 12px;
+    --fs-arrow: 11px;
+
+    --fs-nasabah: 38px;
+    --fs-nasabah-unit: 14px;
+    --fs-stat: 22px;
+    --fs-stat-label: 12px;
+    --fs-circle-num: 18px;
+
+    --page-pad-top: 16px;
+    --page-pad-bottom: 32px;
+    --nav-h: 64px;
+    --nav-pad-y: 10px;
+    --logo: 40px;
+
+    --card-gap: 16px;
+    --card-pad: 24px;
+    --card-gap-in: 20px;
+    --card-r: 24px;
+
+    --panel-pad: 16px;
+    --panel-r: 20px;
+
+    --box-pad: 12px;
+    --hero-box-pad: 12px 16px;
+    --hero-box-r: 16px;
+    --box-gap: 8px;
+    --summary-pad: 12px 16px;
+    --summary-r: 16px;
+
+    --row-h: 36px;
+    --pill-pad-x: 12px;
+    --filter-h: 40px;
+    --page-btn: 40px;
+    --search-w: 100%;
+    --circle: 40px;
+    --bar-h: 10px;
+    --dot: 10px;
+    --swatch-w: 16px;
+    --legend-pct-w: 44px;
+
+    --donut-size: 140px;
+    --donut-hole: 88px;
+    --chart-h: 190px;
+    --chart-axis-w: 40px;
+    --chart-stroke: 2.5px;
+    --chart-dot-border: 2.5px;
+    --chart-bulan-h: 16px;
+
+    --table-min-w: 720px;
+    --table-row-h: 52px;
+    --table-gap: 8px;
+    --table-pad-x: 16px;
+    --th-h: 44px;
+    --th-gap: 4px;
+    --badge-h: 26px;
+
+    --footer-pad-top: 20px;
+    --footer-pad-bottom: 28px;
+    --fs-footer: 12px;
+
+    --fs-meta: 13px;
+    --fs-trend-label: 13px;
+    --fs-axis: 12px;
+    --panel-gap: 16px;
+    --box-r: 16px;
+    --input-h: 44px;
+    --pill-h: 44px;
+    --chart-dot: 12px;
+  }
+}

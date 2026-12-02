@@ -1,0 +1,47 @@
+# Dependensi
+node_modules
+
+# Hasil build
+dist
+dist-ssr
+*.local
+
+# Cache tsc -b dan Vite
+*.tsbuildinfo
+.vite
+
+# Log
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Variabel lingkungan. .env.example sengaja tetap ikut.
+.env
+.env.*
+!.env.example
+
+# Claude Code. launch.json dan CLAUDE.md sengaja tetap ikut:
+# keduanya setelan proyek, bukan setelan pribadi.
+.claude/settings.local.json
+.claude/*.local.json
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/

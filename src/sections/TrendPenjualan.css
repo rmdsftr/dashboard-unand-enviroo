@@ -1,0 +1,27 @@
+.ds-trend__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.ds-trend__ringkas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+}
+
+@media (max-width: 767.98px) {
+  .ds-trend__tabs {
+    flex-wrap: nowrap;
+  }
+
+  .ds-trend__tabs > * {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .ds-trend__ringkas {
+    flex-direction: column;
+    gap: var(--box-gap);
+  }
+}

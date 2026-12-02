@@ -1,0 +1,199 @@
+.ds-bank__panels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+  align-items: stretch;
+}
+
+.ds-bank__panel {
+  flex: 1 1 240px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--panel-gap);
+  padding: var(--panel-pad);
+  border-radius: var(--panel-r);
+  background: var(--bg);
+}
+
+.ds-bank__panel--total {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.ds-bank__kepala {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-height: var(--circle);
+}
+
+.ds-bank__panel--total .ds-bank__kepala {
+  justify-content: space-between;
+}
+
+.ds-bank__kepala-label {
+  font-size: var(--fs-box-label);
+  font-weight: 600;
+  color: var(--sage);
+}
+
+.ds-bank__lingkaran {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--circle);
+  height: var(--circle);
+  flex: none;
+  border-radius: var(--r-pill);
+  background: var(--green);
+  color: var(--white);
+  font-size: var(--fs-circle-num);
+  font-weight: 800;
+}
+
+.ds-bank__ikon {
+  width: var(--circle);
+  height: var(--circle);
+  flex: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-bank__panel[data-seri='1'] .ds-bank__ikon {
+  background: var(--sage);
+  color: var(--ink);
+}
+
+.ds-bank__panel[data-seri='2'] .ds-bank__ikon {
+  background: var(--green);
+  color: var(--white);
+}
+
+.ds-bank__nama {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.3;
+  min-width: 0;
+}
+
+.ds-bank__total {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+
+.ds-bank__total-angka {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.ds-bank__besar {
+  font-size: var(--fs-nasabah);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.ds-bank__besar-unit {
+  font-size: var(--fs-nasabah-unit);
+  font-weight: 600;
+  color: var(--sage);
+}
+
+.ds-bank__kotak {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--box-gap);
+}
+
+.ds-bank__stat {
+  background: var(--white);
+  border-radius: var(--box-r);
+  padding: var(--box-pad);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  min-width: 0;
+}
+
+.ds-bank__stat-label {
+  font-size: var(--fs-stat-label);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.ds-bank__stat-angka {
+  font-size: var(--fs-stat);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.ds-bank__meter {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.ds-bank__meter-teks {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--fs-box-label);
+  font-weight: 600;
+}
+
+.ds-bank__meter-persen {
+  color: var(--muted);
+}
+
+.ds-bank__panel--total .ds-bank__meter-persen {
+  color: var(--sage);
+}
+
+.ds-bank__aktif {
+  color: var(--white);
+  font-weight: 800;
+}
+
+.ds-bank__track {
+  height: var(--bar-h);
+  border-radius: var(--r-pill);
+  background: var(--white);
+  overflow: hidden;
+}
+
+.ds-bank__panel--total .ds-bank__track {
+  background: var(--track-dark);
+}
+
+.ds-bank__isi {
+  width: var(--meter);
+  height: 100%;
+  border-radius: var(--r-pill);
+  background: var(--green);
+}
+
+.ds-bank__panel[data-seri='1'] .ds-bank__isi {
+  background: var(--sage);
+}
+
+@media (max-width: 767.98px) {
+  .ds-bank__panels {
+    flex-direction: column;
+    gap: var(--sp-3);
+  }
+
+  .ds-bank__panel {
+    flex: 1 1 auto;
+  }
+
+  .ds-bank__kepala {
+    min-height: 0;
+  }
+}
