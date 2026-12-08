@@ -10,14 +10,16 @@ import { HeroTotal } from './sections/HeroTotal'
 import { PageHeader } from './sections/PageHeader'
 import {
   BankSampahSkeleton,
-  DuoSkeleton,
+  KomposisiSkeleton,
   SampahSkeleton,
   TrendSkeleton,
+  VolumeSkeleton,
 } from './sections/skeletons'
 
 const Gallery = lazy(() => import('./Gallery'))
 
-const DuoBlock = BLOCKS.duo.Component
+const KomposisiBlock = BLOCKS.komposisi.Component
+const VolumeBlock = BLOCKS.volume.Component
 const SampahBlock = BLOCKS.sampah.Component
 const TrendBlock = BLOCKS.trend.Component
 const BankSampahBlock = BLOCKS['bank-sampah'].Component
@@ -33,9 +35,21 @@ function Dashboard() {
         <PageHeader id="ringkasan" />
         <HeroTotal />
 
-        <LazySection fallback={<DuoSkeleton />}>
-          <DuoBlock />
-        </LazySection>
+        <div className="page__duo">
+          <LazySection
+            className="page__slot page__slot--komposisi"
+            fallback={<KomposisiSkeleton />}
+          >
+            <KomposisiBlock />
+          </LazySection>
+
+          <LazySection
+            className="page__slot page__slot--volume"
+            fallback={<VolumeSkeleton />}
+          >
+            <VolumeBlock />
+          </LazySection>
+        </div>
 
         <LazySection id="sampah" fallback={<SampahSkeleton />}>
           <SampahBlock />

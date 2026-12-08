@@ -38,6 +38,10 @@
   animation: ds-donut-sapu var(--draw-dur) var(--reveal-ease);
 }
 
+[data-draw='out'] .ds-donut::before {
+  animation-play-state: paused;
+}
+
 @keyframes ds-donut-sapu {
   from {
     --donut-sweep: 0%;

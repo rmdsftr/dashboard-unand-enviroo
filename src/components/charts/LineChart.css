@@ -65,6 +65,10 @@
     backwards;
 }
 
+[data-draw='out'] .ds-chart__svg {
+  animation-play-state: paused;
+}
+
 @keyframes ds-garis-sapu {
   from {
     clip-path: inset(-2% 102% -2% -2%);
@@ -116,6 +120,10 @@
   transform: translate(-50%, -50%);
   animation: ds-titik-muncul 240ms var(--reveal-ease) backwards;
   animation-delay: calc(var(--sweep-delay) + var(--dot-t, 0) * var(--sweep-dur));
+}
+
+[data-draw='out'] .ds-chart__titik {
+  animation-play-state: paused;
 }
 
 @keyframes ds-titik-muncul {

@@ -177,6 +177,23 @@
   height: 100%;
   border-radius: var(--r-pill);
   background: var(--green);
+  animation: ds-bank-meter var(--draw-dur) var(--reveal-ease) backwards;
+}
+
+[data-draw='out'] .ds-bank__isi {
+  animation-play-state: paused;
+}
+
+@keyframes ds-bank-meter {
+  from {
+    width: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-bank__isi {
+    animation: none;
+  }
 }
 
 .ds-bank__panel[data-seri='1'] .ds-bank__isi {

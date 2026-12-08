@@ -32,7 +32,6 @@ export function VolumeSampah() {
     <Card
       judul="Volume per sampah"
       caption={caption}
-      className="ds-volume"
       state={state}
       onCobaLagi={q.refetch}
       pesanGagal="Gagal memuat volume per sampah."

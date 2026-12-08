@@ -1,4 +1,5 @@
 import { Card } from '../components/ui/Card'
+import { CountUp } from '../components/ui/CountUp'
 import { BuildingIcon } from '../components/ui/icons'
 import { statusKartu, useBankSampah } from '../hooks/useDashboard'
 import { cssVars } from '../lib/css'
@@ -23,19 +24,23 @@ function PanelBank({ bank, seri }: { bank: BankItem; seri: 1 | 2 }) {
         <div className="ds-bank__stat">
           <span className="ds-bank__stat-label">Terdaftar</span>
           <span className="ds-bank__stat-angka num">
-            {angka(bank.terdaftar)}
+            <CountUp value={bank.terdaftar} />
           </span>
         </div>
         <div className="ds-bank__stat">
           <span className="ds-bank__stat-label">Aktif</span>
-          <span className="ds-bank__stat-angka num">{angka(bank.aktif)}</span>
+          <span className="ds-bank__stat-angka num">
+            <CountUp value={bank.aktif} />
+          </span>
         </div>
       </div>
 
       <div className="ds-bank__meter">
         <div className="ds-bank__meter-teks">
           <span>Nasabah aktif</span>
-          <span className="ds-bank__meter-persen num">{persen}%</span>
+          <span className="ds-bank__meter-persen num">
+            <CountUp value={persen} />%
+          </span>
         </div>
         <div className="ds-bank__track" aria-hidden="true">
           <div
@@ -79,7 +84,9 @@ export function BankSampah() {
           <div className="ds-bank__total">
             <span className="ds-bank__kepala-label">Total nasabah</span>
             <div className="ds-bank__total-angka">
-              <span className="ds-bank__besar num">{angka(terdaftar)}</span>
+              <span className="ds-bank__besar num">
+                <CountUp value={terdaftar} />
+              </span>
               <span className="ds-bank__besar-unit">terdaftar</span>
             </div>
           </div>
@@ -87,9 +94,14 @@ export function BankSampah() {
           <div className="ds-bank__meter">
             <div className="ds-bank__meter-teks">
               <span>
-                <span className="ds-bank__aktif num">{angka(aktif)}</span> aktif
+                <span className="ds-bank__aktif num">
+                  <CountUp value={aktif} />
+                </span>{' '}
+                aktif
               </span>
-              <span className="ds-bank__meter-persen num">{persen}%</span>
+              <span className="ds-bank__meter-persen num">
+                <CountUp value={persen} />%
+              </span>
             </div>
             <div className="ds-bank__track" aria-hidden="true">
               <div

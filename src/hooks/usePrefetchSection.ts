@@ -5,7 +5,7 @@ import type { SectionId } from '../lib/sections'
 import { usePeriode } from './usePeriode'
 
 const TARGETS: Record<SectionId, BlockId[]> = {
-  ringkasan: ['duo'],
+  ringkasan: ['komposisi', 'volume'],
   sampah: ['sampah'],
   'bank-sampah': ['bank-sampah'],
 }

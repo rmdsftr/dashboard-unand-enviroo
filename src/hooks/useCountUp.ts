@@ -7,19 +7,19 @@ function easeOutCubic(t: number): number {
   return 1 - (1 - t) ** 3
 }
 
-export function useCountUp(target: number): number {
-  const [shown, setShown] = useState(target)
-  const current = useRef(target)
+export function useCountUp(target: number, awal = target): number {
+  const [shown, setShown] = useState(awal)
+  const current = useRef(awal)
   const still = useReducedMotion()
 
   useEffect(() => {
-    if (still) {
+    const from = current.current
+
+    if (still || from === target) {
       current.current = target
+      setShown(target)
       return
     }
-
-    const from = current.current
-    if (from === target) return
 
     let frame = 0
     const start = performance.now()

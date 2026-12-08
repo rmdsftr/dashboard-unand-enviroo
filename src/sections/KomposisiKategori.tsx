@@ -12,7 +12,6 @@ export function KomposisiKategori() {
     <Card
       judul="Komposisi per kategori"
       caption="Sampah bersatuan kg"
-      className="ds-komposisi"
       state={state}
       onCobaLagi={q.refetch}
       pesanGagal="Gagal memuat komposisi kategori."

@@ -5,7 +5,12 @@ import { qo } from '../api/queryOptions'
 import { BATAS_VOLUME_KG, SALDO_AWAL, SATUAN_AWAL } from '../lib/defaults'
 import type { PeriodeQuery } from '../types/api'
 
-export type BlockId = 'duo' | 'sampah' | 'trend' | 'bank-sampah'
+export type BlockId =
+  | 'komposisi'
+  | 'volume'
+  | 'sampah'
+  | 'trend'
+  | 'bank-sampah'
 
 type Block = {
   Component: LazyExoticComponent<ComponentType>
@@ -13,7 +18,10 @@ type Block = {
   prefetch: (qc: QueryClient, periode: PeriodeQuery | undefined) => void
 }
 
-const loadDuo = () => import('./Duo')
+const loadKomposisi = () =>
+  import('./KomposisiKategori').then((m) => ({ default: m.KomposisiKategori }))
+const loadVolume = () =>
+  import('./VolumeSampah').then((m) => ({ default: m.VolumeSampah }))
 const loadSampah = () =>
   import('./DetailSampah').then((m) => ({ default: m.DetailSampah }))
 const loadTrend = () =>
@@ -22,12 +30,20 @@ const loadBankSampah = () =>
   import('./BankSampah').then((m) => ({ default: m.BankSampah }))
 
 export const BLOCKS: Record<BlockId, Block> = {
-  duo: {
-    Component: lazy(loadDuo),
-    load: loadDuo,
+  komposisi: {
+    Component: lazy(loadKomposisi),
+    load: loadKomposisi,
     prefetch: (qc, periode) => {
       if (periode === undefined) return
       void qc.prefetchQuery(qo.komposisi(periode))
+    },
+  },
+
+  volume: {
+    Component: lazy(loadVolume),
+    load: loadVolume,
+    prefetch: (qc, periode) => {
+      if (periode === undefined) return
       void qc.prefetchQuery(
         qo.volumeSampah(periode, SATUAN_AWAL, BATAS_VOLUME_KG),
       )

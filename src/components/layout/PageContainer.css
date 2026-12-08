@@ -24,10 +24,20 @@
   align-items: stretch;
 }
 
-.page__duo > .ds-komposisi {
+.page__slot {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.page__slot > .ds-card {
+  flex: 1 1 auto;
+}
+
+.page__slot--komposisi {
   flex: 1 1 300px;
 }
 
-.page__duo > .ds-volume {
+.page__slot--volume {
   flex: 1.5 1 420px;
 }

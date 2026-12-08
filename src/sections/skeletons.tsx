@@ -65,26 +65,26 @@ export function BankSampahBody() {
   )
 }
 
-export function DuoSkeleton() {
+export function KomposisiSkeleton() {
   return (
-    <div className="page__duo">
-      <Card
-        judul="Komposisi per kategori"
-        caption="Sampah bersatuan kg"
-        className="ds-komposisi"
-        state="loading"
-        skeleton={<KomposisiBody />}
-      />
+    <Card
+      judul="Komposisi per kategori"
+      caption="Sampah bersatuan kg"
+      state="loading"
+      skeleton={<KomposisiBody />}
+    />
+  )
+}
 
-      <Card
-        judul="Volume per sampah"
-        caption={<CaptionSkeleton lebar="240px" />}
-        className="ds-volume"
-        state="loading"
-        aksi={<SegSkeleton lebar="150px" />}
-        skeleton={<VolumeBody />}
-      />
-    </div>
+export function VolumeSkeleton() {
+  return (
+    <Card
+      judul="Volume per sampah"
+      caption={<CaptionSkeleton lebar="240px" />}
+      state="loading"
+      aksi={<SegSkeleton lebar="150px" />}
+      skeleton={<VolumeBody />}
+    />
   )
 }
 
